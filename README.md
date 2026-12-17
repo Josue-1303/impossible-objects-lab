@@ -1,20 +1,18 @@
-# Materia Imposible
+# Spider Society
 
-Galería experimental de objetos que no podrían existir. [Abrir el sitio](https://impossible-objects-lab.onrender.com/).
+Enciclopedia no oficial de los arácnidos y las historias de Marvel. [Abrir Spider Society](https://impossible-objects-lab.onrender.com/).
 
-## Versión actual
+## Primera versión
 
-Portada HTML y CSS, una escena con profundidad y una ficha accesible sin depender del movimiento.
+Diez fichas iniciales que cubren personajes, animales, cómics, películas, series, videojuegos y libros. El buscador y el filtro funcionan en el navegador sin enviar consultas al servidor. Un enlace con el identificador de una ficha abre su historia.
 
-## Movimiento e imagen
+## Cómo crecerá el catálogo
 
-- Mover solo lo que ayuda a leer la profundidad, entender una interacción o dirigir la atención.
-- Dar respuestas rápidas a controles y usar transiciones suaves para los cambios de escena. Nada bloquea la navegación.
-- Mantener la escena legible sin cursor y respetar la preferencia del sistema de reducir movimiento.
-- Generar cada pieza para su encuadre real, revisar el recorte en móvil y optimizar las imágenes antes de publicarlas.
+Separar personaje, variante y obra. Registrar alias, universo, formato, año, relación con otros registros y fuentes oficiales. No mezclar cómics con adaptaciones ni tratar equivalencias no confirmadas como canon. La selección actual no es exhaustiva.
 
-## Privacidad y publicación
+## Imagen, movimiento y seguridad
 
-- La galería no tiene cuentas, formularios, rastreadores ni secretos en el repositorio.
-- Antes de incorporar recursos externos, revisar origen, permisos y qué datos recibirían. Las cabeceras de seguridad se configurarán y probarán en Render.
-- Render publica este sitio estático desde la rama main. Revisar el resultado público tras cada commit.
+- Cada imagen debe funcionar en su recorte real de escritorio y móvil. Identificar las ilustraciones generadas como no oficiales y optimizarlas antes de publicar.
+- El movimiento comunica profundidad o estado sin bloquear la navegación. No depende del cursor y respeta la preferencia de movimiento reducido.
+- No guardar datos personales ni secretos en el repositorio. La página no incluye cuentas ni rastreadores. Las cabeceras de seguridad quedan pendientes de configuración y verificación.
+- Los commits web a main activan el despliegue automático del sitio estático en Render.
