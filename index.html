@@ -7,10 +7,11 @@
 <title>Spider Society | Archivo arácnido de Marvel</title>
 <style>
 :root{color-scheme:light;--cream:#f6eee5;--ink:#221619;--deep:#260d18;--red:#931c3c;--pink:#ff8aa3;--line:#d5c1bb;--ease:cubic-bezier(.22,.75,.22,1)}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--cream);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}a{color:inherit}a:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #ba3a59;outline-offset:4px}header,.hero,.catalog,footer{padding-inline:max(1.25rem,calc((100% - 76rem)/2))}header{background:#1b0a12;color:#fff4ec;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:1.05rem;border-bottom:1px solid #ffffff25}.brand,.eyebrow,.tag,.serial{font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;font-weight:800}.hero{background:radial-gradient(ellipse at 82% 45%,#6b1939,#340f22 48%,#200c16 80%);color:#fff3ec;display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:1rem;padding-block:clamp(2rem,7vw,6.5rem);overflow:hidden}.hero h1{font:900 clamp(3.75rem,10vw,9.5rem)/.83 system-ui;letter-spacing:-.09em;margin:.2em 0;max-width:7ch}.hero h1 span{display:block;color:var(--pink)}.hero p:not(.eyebrow){max-width:46ch;color:#ebcbd6}.hero .eyebrow{color:var(--pink)}.jump{display:inline-block;background:var(--cream);color:var(--deep);text-decoration:none;font-weight:800;margin-top:1rem;padding:.65rem 1rem;border-radius:.3rem;transition:background 160ms ease}.jump:hover{background:#ffbed0}.portal{display:grid;place-items:center;position:relative;min-width:0;aspect-ratio:1;perspective:650px;isolation:isolate}.portal::before{content:'';position:absolute;inset:10%;background:radial-gradient(ellipse,#ff427864,transparent 70%);filter:blur(16px)}.portal svg{width:93%;height:auto;transform:rotateX(10deg) rotateY(-12deg) translateZ(24px);transition:transform 470ms var(--ease);filter:drop-shadow(0 0 15px #fd466d80)}.serial{position:absolute;bottom:2%;right:3%;color:#ffc7d4}.catalog{padding-block:3rem 4rem}.catalog h2{font-size:clamp(2rem,5vw,4.4rem);line-height:1;letter-spacing:-.055em;margin:.25rem 0 1.3rem}.catalog .eyebrow{color:var(--red)}.controls{display:grid;grid-template-columns:1fr minmax(12rem,.37fr);gap:1rem}.controls label{display:grid;font-size:.875rem;font-weight:750;gap:.3rem}.controls input,.controls select{min-width:0;background:#fff9f3;color:var(--ink);padding:.7rem;border:1px solid #9a7f7d;border-radius:.4rem;font:inherit}.status{font-size:.875rem;color:#664b50}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.entry{background:#fffaf4;border:1px solid var(--line);border-radius:.7rem;padding:1.1rem;transition:transform 230ms var(--ease),box-shadow 230ms var(--ease)}.entry h3{margin:.5rem 0 .1rem;font-size:1.35rem;line-height:1.2}.tag{color:var(--red);font-size:.64rem}.entry p{margin:.35rem 0 .85rem}.entry details{border-top:1px solid var(--line);padding-top:.6rem}.entry summary{cursor:pointer;font-weight:750}.entry details a{color:var(--red);font-weight:750}footer{background:var(--deep);color:#f3d9dd;padding-block:1.25rem;font-size:.9rem}@media(hover:hover) and (prefers-reduced-motion:no-preference){.portal:hover svg{transform:rotateX(5deg) rotateY(8deg) translateZ(46px)}.entry:hover{transform:translateY(-3px);box-shadow:0 12px 24px #270a171a}}@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.hero,.controls,.grid{grid-template-columns:1fr}.portal{max-width:25rem;width:100%;margin:auto}.hero h1{font-size:clamp(3.6rem,15vw,6.3rem)}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+.top-nav{display:flex;align-items:center;gap:clamp(.6rem,2vw,1.3rem)}.top-nav select{color:#fff3ec;background:#391122;border:1px solid #e8a8b8;border-radius:.35rem;padding:.38rem .5rem;font:inherit}.top-nav select:focus-visible{outline-color:#ffc7d4}@media(max-width:390px){header{flex-wrap:wrap}.top-nav{justify-content:space-between;flex:1 0 100%}}
 </style>
 </head>
 <body>
-<header><span class="brand">Spider Society</span><a href="#archivo">Abrir archivo</a></header>
+<header><span class="brand">Spider Society</span><div class="top-nav"><a href="#archivo">Abrir archivo</a><select id="language" aria-label="Idioma de la página" hidden><option value="en" lang="en">English</option><option value="fi" lang="fi">Suomi</option><option value="es" lang="es">Español</option></select></div></header>
 <main>
 <section class="hero" aria-labelledby="titulo"><div><p class="eyebrow">Archivo no oficial de Marvel · Vol. 01</p><h1 id="titulo">Spider <span>Society</span></h1><p>Una enciclopedia de los arácnidos de Marvel. Explora quién lleva la máscara, de qué mundo viene y en qué historias aparece.</p><a class="jump" href="#archivo">Explorar el archivo ↓</a></div>
 <div class="portal" aria-hidden="true"><svg viewBox="0 0 400 400" fill="none"><defs><linearGradient id="glow" x2="1" y2="1"><stop stop-color="#ffb5a4"/><stop offset="1" stop-color="#ff436f"/></linearGradient></defs><g stroke="url(#glow)"><path opacity=".35" d="M200 12 350 62 388 204 333 348 197 388 51 325 14 198 65 64Z"/><path opacity=".55" d="M200 52 319 91 349 203 305 319 198 351 82 301 52 198 94 92Z"/><path opacity=".7" d="M200 95 283 123 305 202 274 283 198 306 117 270 96 198 125 124Z"/><path d="M200 138 250 154 263 201 245 250 199 263 150 242 138 199 155 155Z"/><path opacity=".5" d="M200 12v376M14 198l374 6M65 64l268 284M350 62 51 325"/></g><path fill="#ff9ab3" d="M200 169c12 0 20 9 20 19 0 5-2 9-5 12 7 6 11 15 11 25 0 16-11 27-26 27s-26-11-26-27c0-10 4-19 11-25a19 19 0 0 1-5-12c0-10 8-19 20-19Z"/><path stroke="#ff9ab3" stroke-width="5" stroke-linecap="round" d="m185 194-26-15-13-23m35 49-36-5-15-12m47 27-36 9-11 19m49-15-28 25-2 19m66-78 26-15 13-23m-35 49 36-5 15-12m-47 27 36 9 11 19m-49-15 28 25 2 19"/></svg><span class="serial">Nexo / 001</span></div></section>
@@ -40,16 +41,279 @@ function filter(){
  const terms=normalized(query.value.trim()).split(/\s+/);
  let shown=0;
  for(const row of records){
-  const text=normalized(row.textContent+' '+row.dataset.type);
+  const text=normalized(row.textContent+' '+row.dataset.type+' '+row.dataset.search);
   row.hidden=!(terms.every(term=>text.includes(term))&&(!type.value||row.dataset.type===type.value));
   if(!row.hidden)shown++;
  }
- status.textContent=shown ? shown+' de '+records.length+' fichas disponibles.' : 'No hay coincidencias. Prueba otro término o tipo.';
+ const message=localeCopy[locale];
+ status.textContent=shown ? message.all.replace('{shown}',shown).replace('{total}',records.length) : message.none;
 }
 query.addEventListener('input',filter);
 type.addEventListener('change',filter);
 document.querySelector('#controls').hidden=false;
-filter();
+
+const localeCopy = {
+  "en": {
+    "ui": [
+      "Spider Society | Marvel spider archive",
+      "Open archive",
+      "Unofficial Marvel archive · Vol. 01",
+      "An encyclopedia of Marvel’s spider characters. Find out who wears the mask, where they come from, and which stories they appear in.",
+      "Explore the archive ↓",
+      "Nexus / 001",
+      "Index · First selection",
+      "The web of stories",
+      "Search by name, universe, or format",
+      "e.g. Miles, Insomniac, Spider-Ham",
+      "Filter by type",
+      "Page language",
+      "Spider Society · An unofficial fan project, not affiliated with Marvel. The site has no user accounts or trackers."
+    ],
+    "types": [
+      "All",
+      "Characters",
+      "Spiders and animals",
+      "Comics",
+      "Films",
+      "TV series",
+      "Video games",
+      "Books"
+    ],
+    "all": "{shown} of {total} entries.",
+    "none": "No matches. Try a different term or category.",
+    "items": [
+      [
+        "Character · Comics / Earth-616",
+        "Peter Parker",
+        "Spider-Man in the main Marvel Comics continuity.",
+        "Story and appearances",
+        "A bite gives him spider-like abilities. Uncle Ben’s death changes how Peter understands the responsibility that comes with using them.",
+        "Debut: Amazing Fantasy #15"
+      ],
+      [
+        "Character · Comics / Ultimate",
+        "Miles Morales",
+        "His comics story begins in the original Ultimate Universe, Earth-1610.",
+        "Story and appearances",
+        "Miles takes up the mantle after his world’s Peter Parker dies. His abilities include camouflage and bioelectric blasts.",
+        "See the animated adaptation"
+      ],
+      [
+        "Character · Comics / Earth-65",
+        "Gwen Stacy / Ghost-Spider",
+        "In her reality, Gwen is bitten instead of Peter.",
+        "Story and appearances",
+        "Also known as Spider-Gwen, she debuts in Edge of Spider-Verse #2 (2014). Her film incarnation belongs to a separate continuity.",
+        "See the animated adaptation"
+      ],
+      [
+        "Character · Comics / 2099",
+        "Miguel O’Hara / Spider-Man 2099",
+        "A geneticist in a future dominated by corporations.",
+        "Story and appearances",
+        "An experiment alters his DNA. The Miguel who leads the Spider Society on screen belongs to the film continuity.",
+        "See the animated adaptation"
+      ],
+      [
+        "Animal · Comics / Parody",
+        "Peter Porker / Spider-Ham",
+        "A spider hero from a world of anthropomorphic animals.",
+        "Story",
+        "His origin flips Peter Parker’s: he starts out as a spider and gains a pig-like appearance after being bitten by May Porker."
+      ],
+      [
+        "Comic · 1962",
+        "Amazing Fantasy #15",
+        "The first appearance of Peter Parker’s Spider-Man.",
+        "Entry",
+        "Stan Lee and Steve Ditko introduce Peter’s origin and the turning point that shapes his sense of responsibility.",
+        "See Peter Parker"
+      ],
+      [
+        "Film · Animation / Sony",
+        "Across the Spider-Verse",
+        "Miles reunites with Gwen and discovers Miguel’s organization.",
+        "Entry and source",
+        "The film versions are catalogued separately from their comics counterparts.",
+        "Sony Pictures"
+      ],
+      [
+        "TV series · Animation / 1994",
+        "Spider-Man: The Animated Series",
+        "An animated series about Peter Parker, set in its own continuity.",
+        "Entry",
+        "The series retells stories such as the symbiote’s arrival and the consequences of wearing the black suit."
+      ],
+      [
+        "Video game · Insomniac",
+        "Marvel’s Spider-Man 2",
+        "Peter and Miles share the lead in Insomniac’s game universe.",
+        "Entry and source",
+        "The game switches between Peter and Miles. Its versions of Venom and Kraven belong to Insomniac’s separate continuity.",
+        "PlayStation"
+      ],
+      [
+        "Book · Novel / David Liss",
+        "Marvel’s Spider-Man: Hostile Takeover",
+        "A prequel novel to Insomniac’s first Marvel’s Spider-Man game.",
+        "Entry and source",
+        "It is catalogued as part of the game continuity, not Earth-616.",
+        "Titan Books"
+      ]
+    ]
+  },
+  "fi": {
+    "ui": [
+      "Spider Society | Marvelin hämähäkkiarkisto",
+      "Avaa arkisto",
+      "Epävirallinen Marvel-arkisto · Osa 01",
+      "Tutustu Marvelin hämähäkkihahmoihin. Selvitä, kuka kätkeytyy naamion taakse, mistä maailmasta hahmo tulee ja missä tarinoissa hän esiintyy.",
+      "Tutustu arkistoon ↓",
+      "Risteys / 001",
+      "Hakemisto · Ensimmäiset tietueet",
+      "Tarinoiden verkko",
+      "Hae nimellä, universumilla tai julkaisumuodolla",
+      "esim. Miles, Insomniac, Spider-Ham",
+      "Suodata tyypin mukaan",
+      "Sivun kieli",
+      "Spider Society on epävirallinen faniprojekti, jolla ei ole yhteyttä Marveliin. Sivustolla ei ole käyttäjätilejä eikä seurantaa."
+    ],
+    "types": [
+      "Kaikki",
+      "Hahmot",
+      "Hämähäkit ja eläimet",
+      "Sarjakuvat",
+      "Elokuvat",
+      "TV-sarjat",
+      "Videopelit",
+      "Kirjat"
+    ],
+    "all": "{shown} / {total} tietuetta.",
+    "none": "Ei osumia. Kokeile toista hakusanaa tai tyyppiä.",
+    "items": [
+      [
+        "Hahmo · Sarjakuvat / Maa-616",
+        "Peter Parker",
+        "Marvelin sarjakuvien pääjatkumon Hämähäkkimies.",
+        "Tarina ja esiintymiset",
+        "Purema antaa Peterille hämähäkin kykyjä. Ben-sedän kuolema muuttaa hänen käsitystään vastuusta, joka kykyjen käyttöön liittyy.",
+        "Ensiesiintyminen: Amazing Fantasy #15"
+      ],
+      [
+        "Hahmo · Sarjakuvat / Ultimate",
+        "Miles Morales",
+        "Hänen sarjakuvatarinansa alkaa alkuperäisessä Ultimate-universumissa, Maassa 1610.",
+        "Tarina ja esiintymiset",
+        "Miles ryhtyy Hämähäkkimieheksi oman maailmansa Peter Parkerin kuoltua. Hän osaa muun muassa naamioitua ympäristöönsä ja tuottaa biosähköisiä purkauksia.",
+        "Katso animaatioelokuva"
+      ],
+      [
+        "Hahmo · Sarjakuvat / Maa-65",
+        "Gwen Stacy / Ghost-Spider",
+        "Hänen maailmassaan hämähäkki puree Peterin sijaan Gweniä.",
+        "Tarina ja esiintymiset",
+        "Myös Spider-Gweninä tunnettu hahmo esiintyy ensi kertaa sarjakuvassa Edge of Spider-Verse #2 (2014). Elokuvaversio kuuluu omaan jatkumoonsa.",
+        "Katso animaatioelokuva"
+      ],
+      [
+        "Hahmo · Sarjakuvat / 2099",
+        "Miguel O’Hara / Spider-Man 2099",
+        "Geenitutkija tulevaisuudessa, jossa suuryritykset hallitsevat.",
+        "Tarina ja esiintymiset",
+        "Koe muuttaa hänen DNA:taan. Elokuvassa Spider Societyä johtava Miguel kuuluu elokuvan omaan jatkumoon.",
+        "Katso animaatioelokuva"
+      ],
+      [
+        "Eläin · Sarjakuvat / Parodia",
+        "Peter Porker / Spider-Ham",
+        "Hämähäkkisankari maailmasta, jossa eläimet käyttäytyvät ihmisten tavoin.",
+        "Tarina",
+        "Alkuperätarina kääntää Peter Parkerin tarinan nurinpäin: Peter Porker on aluksi hämähäkki, joka saa sian ulkomuodon May Porkerin purtua häntä."
+      ],
+      [
+        "Sarjakuva · 1962",
+        "Amazing Fantasy #15",
+        "Peter Parkerin Hämähäkkimiehen ensiesiintyminen.",
+        "Tietue",
+        "Stan Leen ja Steve Ditkon tarina kertoo Peterin alkuperästä ja käännekohdasta, joka muovaa hänen vastuuntuntoaan.",
+        "Tutustu Peter Parkeriin"
+      ],
+      [
+        "Elokuva · Animaatio / Sony",
+        "Across the Spider-Verse",
+        "Miles tapaa Gwenin uudelleen ja saa tietää Miguelin järjestöstä.",
+        "Tietue ja lähde",
+        "Elokuvaversiot on luetteloitu erilleen vastaavista sarjakuvahahmoista.",
+        "Sony Pictures"
+      ],
+      [
+        "TV-sarja · Animaatio / 1994",
+        "Spider-Man: The Animated Series",
+        "Peter Parkerista kertova animaatiosarja, jolla on oma jatkumonsa.",
+        "Tietue",
+        "Sarja kertoo oman versionsa muun muassa symbiootin saapumisesta ja mustan puvun käyttämisen seurauksista."
+      ],
+      [
+        "Videopeli · Insomniac",
+        "Marvel’s Spider-Man 2",
+        "Peter ja Miles jakavat pääroolin Insomniacin pelimaailmassa.",
+        "Tietue ja lähde",
+        "Pelissä pelataan kahdella eri Hämähäkkimiehellä. Tässä pelissä nähdyt Venom ja Kraven kuuluvat pelien omaan jatkumoon.",
+        "PlayStation"
+      ],
+      [
+        "Kirja · Romaani / David Liss",
+        "Marvel’s Spider-Man: Hostile Takeover",
+        "Romaani sijoittuu aikaan ennen Insomniacin ensimmäisen Marvel’s Spider-Man -pelin tapahtumia.",
+        "Tietue ja lähde",
+        "Kirja kuuluu pelien jatkumoon, ei Maa-616:n tarinoihin.",
+        "Titan Books"
+      ]
+    ]
+  }
+};
+const locales = ['en','fi','es'];
+const localePicker = document.querySelector('#language');
+const textTargets = ['title','header a','.hero .eyebrow','.hero p:not(.eyebrow)','.jump','.serial','.catalog .eyebrow','#catalogo'];
+const options = Array.from(type.options);
+const original = {
+ ui:["Spider Society | Archivo arácnido de Marvel","Abrir archivo","Archivo no oficial de Marvel · Vol. 01","Una enciclopedia de los arácnidos de Marvel. Explora quién lleva la máscara, de qué mundo viene y en qué historias aparece.","Explorar el archivo ↓","Nexo / 001","Índice · Primera selección","La red de historias","Buscar por nombre, universo o formato","Ej. Miles, Insomniac, Spider-Ham","Filtrar por tipo","Idioma de la página","Spider Society · Proyecto de fans sin afiliación oficial con Marvel. No usamos cuentas ni rastreadores en la página."],
+ types:options.map(option=>option.textContent),
+ all:'{shown} de {total} fichas disponibles.',
+ none:'No hay coincidencias. Prueba otro término o tipo.',
+ items:records.map(row=>Array.from(row.querySelectorAll('.tag,h3,p,summary,a'),node=>node.textContent))
+};
+localeCopy.es=original;
+for(const option of options)option.value=option.value;
+let locale='en';
+function setLanguage(next,updateUrl=false){
+ locale=locales.includes(next)?next:'en';
+ const copy=localeCopy[locale];
+ document.documentElement.lang=locale;
+ localePicker.value=locale;
+ textTargets.forEach((selector,index)=>{document.querySelector(selector).textContent=copy.ui[index];});
+ query.parentElement.firstChild.nodeValue=copy.ui[8];
+ query.placeholder=copy.ui[9];
+ type.parentElement.firstChild.nodeValue=copy.ui[10];
+ localePicker.setAttribute('aria-label',copy.ui[11]);
+ document.querySelector('footer').textContent=copy.ui[12];
+ options.forEach((option,index)=>{option.textContent=copy.types[index];});
+ records.forEach((row,index)=>{
+  const fields=row.querySelectorAll('.tag,h3,p,summary,a');
+  fields.forEach((node,field)=>{node.textContent=copy.items[index][field];});
+  row.dataset.search=original.items[index].join(' ')+' '+copy.types[options.findIndex(option=>option.value===row.dataset.type)];
+ });
+ if(updateUrl){
+  const url=new URL(location.href);
+  url.searchParams.set('lang',locale);
+  history.replaceState(null,'',url);
+ }
+ filter();
+}
+localePicker.addEventListener('change',()=>setLanguage(localePicker.value,true));
+setLanguage(new URLSearchParams(location.search).get('lang'));
+localePicker.hidden=false;
+
 function reveal(){
  const selected=records.find(row=>'#'+row.id===location.hash);
  if(!selected)return;
