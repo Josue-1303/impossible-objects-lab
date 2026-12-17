@@ -27,6 +27,7 @@ header{background:#10090e;position:relative;z-index:2;border-color:#60243c}
 .catalog .eyebrow::before{content:'';position:absolute;left:0;top:.52em;width:.6rem;height:.6rem;background:#9c1b42;transform:rotate(45deg)}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){.hero:hover .hero-media img{transform:scale(1.045) translateX(-.3%)}}
 @media(max-width:700px){.hero{align-content:end;min-height:0;padding-top:clamp(15.7rem,66vw,28rem);padding-bottom:2.55rem}.hero h1{font-size:clamp(4.05rem,14vw,6.6rem)}.hero-media{height:clamp(21rem,89vw,39rem);bottom:auto}.hero-media img{object-position:center 42%;transform:none}.hero::before{background:linear-gradient(180deg,#1409111a 3%,#14091109 23%,#140911ab 42%,#140911 78%)}.hero::after{inset:.65rem}.hero .serial{top:.85rem;bottom:auto;right:.85rem;font-size:.57rem}.hero-copy p:not(.eyebrow){max-width:35ch}}
+.profile-link{display:inline-block;margin:.1rem 0 .85rem;color:var(--red);font-weight:850;text-underline-offset:.2em}
 </style>
 </head>
 <body>
@@ -39,7 +40,7 @@ header{background:#10090e;position:relative;z-index:2;border-color:#60243c}
 <p class="status" id="status" role="status">Selección inicial. Las adaptaciones se registran separado de los cómics.</p>
 <div class="grid" id="entries">
 <article class="entry" id="peter" data-type="Personajes"><span class="tag">Personaje · Cómics / Tierra-616</span><h3>Peter Parker</h3><p>El Spider-Man de la continuidad principal de Marvel Comics.</p><details><summary>Historia y apariciones</summary><p>Una mordedura le da habilidades arácnidas. La muerte del tío Ben cambia cómo entiende la responsabilidad de usarlas.</p><a href="#amazing">Debut: Amazing Fantasy #15</a></details></article>
-<article class="entry" id="miles" data-type="Personajes"><span class="tag">Personaje · Cómics / Ultimate</span><h3>Miles Morales</h3><p>Su historia en los cómics empieza en el universo Ultimate original, Tierra-1610.</p><details><summary>Historia y apariciones</summary><p>Tras la muerte del Peter Parker de su mundo, Miles toma el manto. Entre sus habilidades están el camuflaje y las descargas bioeléctricas.</p><a href="#across">Ver la adaptación animada</a></details></article>
+<article class="entry" id="miles" data-type="Personajes"><span class="tag">Personaje · Cómics / Ultimate</span><h3>Miles Morales</h3><p>Su historia en los cómics empieza en el universo Ultimate original, Tierra-1610.</p><a class="profile-link" href="miles.html?lang=es">Ver la página de Miles</a><details><summary>Historia y apariciones</summary><p>Tras la muerte del Peter Parker de su mundo, Miles toma el manto. Entre sus habilidades están el camuflaje y las descargas bioeléctricas.</p><a href="#across">Ver la adaptación animada</a></details></article>
 <article class="entry" id="gwen" data-type="Personajes"><span class="tag">Personaje · Cómics / Tierra-65</span><h3>Gwen Stacy / Ghost-Spider</h3><p>En su realidad, Gwen recibe la mordedura en lugar de Peter.</p><details><summary>Historia y apariciones</summary><p>Conocida también como Spider-Gwen, debuta en Edge of Spider-Verse #2 (2014). Su versión cinematográfica tiene su propio registro.</p><a href="#across">Ver la adaptación animada</a></details></article>
 <article class="entry" id="miguel" data-type="Personajes"><span class="tag">Personaje · Cómics / 2099</span><h3>Miguel O’Hara / Spider-Man 2099</h3><p>Un genetista de un futuro dominado por corporaciones.</p><details><summary>Historia y apariciones</summary><p>Un experimento altera su ADN. El Miguel que dirige la Spider Society en la película pertenece a esa adaptación.</p><a href="#across">Ver la adaptación animada</a></details></article>
 <article class="entry" id="ham" data-type="Arañas y animales"><span class="tag">Animal · Cómics / Parodia</span><h3>Peter Porker / Spider-Ham</h3><p>El héroe arácnido de una realidad de animales antropomorfos.</p><details><summary>Historia</summary><p>Su origen invierte el de Peter Parker: empieza como una araña y adquiere apariencia porcina tras una mordedura de May Porker.</p></details></article>
@@ -300,7 +301,7 @@ const original = {
  types:options.map(option=>option.textContent),
  all:'{shown} de {total} fichas disponibles.',
  none:'No hay coincidencias. Prueba otro término o tipo.',
- items:records.map(row=>Array.from(row.querySelectorAll('.tag,h3,p,summary,a'),node=>node.textContent))
+ items:records.map(row=>Array.from(row.querySelectorAll('.tag,h3,p,summary,a:not(.profile-link)'),node=>node.textContent))
 };
 localeCopy.es=original;
 for(const option of options)option.value=option.value;
@@ -319,9 +320,12 @@ function setLanguage(next,updateUrl=false){
  type.parentElement.firstChild.nodeValue=copy.ui[10];
  localePicker.setAttribute('aria-label',copy.ui[11]);
  document.querySelector('footer').textContent=copy.ui[12];
+ const fullProfile=document.querySelector('.profile-link');
+ fullProfile.href='miles.html?lang='+locale;
+ fullProfile.textContent={en:'Open Miles’s full story',fi:'Lue Milesin koko tarina',es:'Ver la página de Miles'}[locale];
  options.forEach((option,index)=>{option.textContent=copy.types[index];});
  records.forEach((row,index)=>{
-  const fields=row.querySelectorAll('.tag,h3,p,summary,a');
+  const fields=row.querySelectorAll('.tag,h3,p,summary,a:not(.profile-link)');
   fields.forEach((node,field)=>{node.textContent=copy.items[index][field];});
   row.dataset.search=original.items[index].join(' ')+' '+copy.types[options.findIndex(option=>option.value===row.dataset.type)];
  });
