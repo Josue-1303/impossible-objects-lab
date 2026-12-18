@@ -391,7 +391,7 @@ setLanguage(new URLSearchParams(location.search).get('lang')||'es');
  let visible=false,played=false;
  const sync=()=>{
   if(root.dataset.motion!=='on'||reduced.matches||!visible){video.pause();delete video.dataset.playing;return;}
-  if(played)return;
+  if(played){if(video.readyState>=2)video.dataset.playing='';return;}
   if(!video.hasAttribute('src'))video.src=video.dataset.src;
   video.play().catch(()=>{});
  };

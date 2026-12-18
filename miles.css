@@ -284,3 +284,5 @@ html[data-motion=on] .power-scene[data-charge] .power-distance::before{animation
 .hero .world-middle{z-index:2;pointer-events:none}.hero .cover-ink{z-index:3}.hero .scene svg.cover-thread,.hero .scene:hover svg.cover-thread{z-index:4}.hero .world-front{z-index:5}
 html[data-motion=off] .hero .brooklyn-motion{display:none}
 @media(prefers-reduced-motion:reduce){.hero .brooklyn-motion{display:none!important}}
+
+.hero .brooklyn-motion{mask-image:linear-gradient(90deg,transparent 0%,black 42%),linear-gradient(180deg,transparent 0%,black 19%,black 83%,transparent 100%);mask-composite:intersect}
